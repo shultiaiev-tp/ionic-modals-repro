@@ -11,7 +11,7 @@
 
   <ion-button expand="block" (click)="openInnerModal()">Open Inner Modal</ion-button>
 
-  <ion-modal #innerModal [presentingElement]="modal">
+  <ion-modal #innerModal [presentingElement]="modal" [keepContentsMounted]="true">
     <ng-template>
       <ion-header>
         <ion-toolbar>
