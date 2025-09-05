@@ -1,13 +1,13 @@
-import { Component, ElementRef, ViewChild } from '@angular/core';
-import { IonHeader, IonToolbar, IonTitle, IonContent, IonButton, ModalController } from '@ionic/angular/standalone';
-import { ExploreContainerComponent } from '../explore-container/explore-container.component';
-import { ModalComponent } from '../components/modal/modal.component';
+import {Component} from '@angular/core';
+import {IonContent, IonNav, ModalController} from '@ionic/angular/standalone';
+import {ModalComponent} from '../components/modal/modal.component';
+import {TestPageComponent} from "../test-page.component";
 
 @Component({
   selector: 'app-tab1',
   templateUrl: 'tab1.page.html',
   styleUrls: ['tab1.page.scss'],
-  imports: [IonHeader, IonToolbar, IonTitle, IonContent, IonButton, ExploreContainerComponent],
+  imports: [IonContent, IonNav],
 })
 export class Tab1Page {
   private modal: HTMLIonModalElement | null = null;
@@ -39,4 +39,6 @@ export class Tab1Page {
       this.modal.dismiss();
     }
   }
+
+  protected readonly TestPageComponent = TestPageComponent;
 }
